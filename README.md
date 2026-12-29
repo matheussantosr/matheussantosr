@@ -6,6 +6,9 @@ I run [Meridian](https://meridianpapers.com), a one-person research lab. Every s
 
 ## Start here
 
+- **[origami](https://github.com/matheussantosr/origami)** · Python, SQL<br>
+  In WildChat-4.8M, a public log of ChatGPT conversations, 84% of the IP addresses come with one pair of request headers
+  and look like random numbers. Studies that count them as users can get the wrong picture. Paper in preparation.
 - **[rottenford](https://github.com/MeridianAI-Labs/rottenford)** · Python, on [PyPI](https://pypi.org/project/rottenford/)<br>
   Asks a language model the same question hundreds of times and shows which answers and mistakes keep coming back.
   I checked its error margins against 2.54 million real answers.
